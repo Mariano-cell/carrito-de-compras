@@ -1,0 +1,76 @@
+.card {
+    display: flex;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: aliceblue;
+    flex-direction: row;
+    align-items: center;
+}
+
+.card-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.card-content {
+    flex: 1;
+    background-color: rgb(170, 182, 191);
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.card-title {
+    margin: 0;
+}
+
+.card-description {
+    margin: 0 0 10px 0;
+
+}
+
+.card-price {
+    margin: 0;
+    font-weight: bold;
+    margin: 1px 1px 3px 15px;
+}
+
+.remove-button {
+    background-color: rgb(185, 67, 67);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: 0 0 3px 0;
+    transition: .5s all ease;
+}
+
+.add-button {
+    background-color: rgb(77, 112, 86);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin: 0 0 3px 0;
+    transition: .5s all ease;
+}
+
+.remove-button:hover{
+    background-color: rgb(184, 88, 88);
+}
+.add-button:hover{
+    background-color: rgb(98, 125, 105);
+}

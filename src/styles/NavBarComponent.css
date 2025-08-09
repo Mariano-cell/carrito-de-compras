@@ -1,0 +1,10 @@
+.custom-navbar {
+    width: 90%;
+    margin: 0 auto; 
+  }
+
+  @media (max-width=991px){
+    cart-icon{
+      display: none;
+    }
+  }
